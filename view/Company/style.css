@@ -1,0 +1,66 @@
+.fa-solid.fa-heart{
+    display: none;
+}
+.img-thumbnail {
+    background: transparent;
+    border: unset;
+    height: 250px;
+}
+
+.think {
+    background-color: lightgray;
+    border-radius: 10px;
+    margin: 30px 0px;
+    height: 200px;
+}
+
+.accordion{
+    --bs-accordion-btn-focus-box-shadow: unset;
+    --bs-accordion-active-bg: #d7d7d7;
+}
+
+.accordion-item:first-of-type{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.accordion-item:last-of-type{
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.accordion-item:first-of-type>.accordion-header .accordion-button{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.accordion-item:not(:first-of-type){
+    border-top: var(--bs-accordion-border-width) solid var(--bs-accordion-border-color);
+}
+
+.accordion-item{
+    margin: 15px 0px;
+    border-radius: 15px;
+}
+
+.accordion-button{
+    background-color: transparent;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.reviw-area{
+    width: 100%;
+    height: 140px;
+    padding: 12px;
+    resize: unset;
+    background-color: #f3f3f3;
+    outline: 0;
+    border: unset;
+    border-radius: 10px;
+}
+
+.reviw-stars{
+    margin: 10px 0px;
+    color: yellow;
+    cursor: pointer;
+}

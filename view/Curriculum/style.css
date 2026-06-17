@@ -1,0 +1,25 @@
+#downloadcv{
+    width: 142px;
+}
+
+#updatecv{
+    width: 261px;
+}
+
+#cvcontainer{
+    height: 1190px;
+}
+
+@media(max-width: 700px){
+
+    #cvcontainer{
+        height: 760px;
+    }
+}
+
+@media(max-width: 500px){
+
+    #cvcontainer{
+        height: 390px;
+    }
+}

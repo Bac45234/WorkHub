@@ -1,0 +1,61 @@
+.container{
+    width: 800px;
+    margin: 100px auto;
+}
+
+.container .row div{
+    margin-bottom: 40px;
+}
+
+.container .row div i{
+    display: none;
+    margin-left: 10px;
+}
+
+label{
+    font-weight: 700;
+    font-size: medium;
+}
+
+input{
+    width: 100%;
+    outline: 0;
+    border: unset;
+    border-bottom: 1px solid gainsboro;
+    font-family: sans-serif;
+    color: grey;
+    font-size: larger;
+}
+input:focus{
+    border-bottom-color: black;
+}
+
+.container a{
+    color: gray;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+    
+    #Scroll_header{
+        height: 120px;
+    }
+
+    .container .row div i{
+        font-size: medium;
+        margin-left: 3px;
+    }
+
+    .container{
+        width: 100%;
+    }
+
+    label{
+        font-weight: 800;
+        font-size: xx-small;
+    }
+
+    input{
+        font-size: smaller;
+    }
+}

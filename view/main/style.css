@@ -1,0 +1,100 @@
+#Banner {
+    background-image: url('../../img/Banner.webp');
+    height: 650px;
+    background-position: center;
+
+    h1{
+        font-size: 8vw;
+    }
+}
+
+.img-thumbnail {
+    background: transparent;
+    border: unset;
+    width: 600px;
+    border-radius: 25px;
+}
+
+.icons-slider {
+
+    margin: 100px 0px; 
+    
+    .sample-slider {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    .sample-slider img {
+        width: 100%;
+    }
+
+    img {
+        height: 100px;
+        margin: auto;
+        display: block;
+        border-radius: 10px;
+    }
+}
+
+.reviw-container {
+    height: 200px;
+    margin-bottom: 100px;
+    background-color: rgb(235, 235, 235);
+    padding: 20px 0px;
+    position: relative;
+    text-align: center;
+
+    .sample-slider {
+        width: 80%;
+    }
+
+    .swiper-button-prev {
+        left: 50px;
+        color: black;
+    }
+
+    .swiper-button-next {
+        right: 50px;
+        color: black;
+    }
+
+    .swiper-pagination-bullet-active {
+        background-color: black;
+    }
+}
+
+.reviw-card {
+    height: 100px;
+    background-color: white;
+    font-size: small;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+
+
+    .stars {
+        margin: unset;
+    }
+
+    .comment {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 65px;
+        margin: 0px 12px;
+        font-size: smaller;
+        overflow: hidden;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .reviw-container .swiper-button-prev {
+        left: 10px;
+    }
+
+    .reviw-container .swiper-button-next {
+        right: 10px;
+    }
+
+}

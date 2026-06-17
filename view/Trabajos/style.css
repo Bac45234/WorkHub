@@ -1,0 +1,33 @@
+.accordion{
+    --bs-accordion-btn-focus-box-shadow: unset;
+    --bs-accordion-active-bg: #d7d7d7;
+}
+
+.accordion-item:first-of-type{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.accordion-item:last-of-type{
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.accordion-item:first-of-type>.accordion-header .accordion-button{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.accordion-item:not(:first-of-type){
+    border-top: var(--bs-accordion-border-width) solid var(--bs-accordion-border-color);
+}
+
+.accordion-item{
+    margin: 15px 0px;
+    border-radius: 15px;
+}
+
+.accordion-button{
+    background-color: transparent;
+    border-radius: 15px 15px 0px 0px;
+}

@@ -1,0 +1,102 @@
+html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 100%;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+    background-color: #003b73;
+    color: #fff;
+    padding: 20px;
+    float: left;
+    width: 40%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.profile-pic img {
+    width: 100%;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.contact p,
+.languages ul,
+.education p {
+    font-size: 0.9em;
+}
+
+.languages ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.languages ul li {
+    margin-bottom: 10px;
+}
+
+.main-content {
+    padding: 20px;
+    height: 100%;
+    float: left;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.main-content h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.main-content h4 {
+    color: #003b73;
+    margin-top: 20px;
+}
+
+.about-me p,
+.experience p {
+    font-size: 0.9em;
+}
+
+.job {
+    margin-bottom: 20px;
+}
+
+.job h3 {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.job p {
+    margin: 5px 0;
+}
+
+.job span {
+    font-size: 0.9em;
+    color: #777;
+}
